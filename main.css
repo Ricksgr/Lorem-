@@ -1,0 +1,49 @@
+body{
+    background: linear-gradient(135deg, #240046, #5a189a);
+    background-color: black;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    text-align: justify;
+    margin: 20px;
+}
+.container{
+    max-width: 900px;
+    margin: auto;
+    border: 2px solid black;
+    border-radius: 15px;
+    box-shadow: 15px 15px 15px rgb(123, 33, 196);
+    padding: 30px;
+    background-color: black;
+}
+.container:hover{
+    transform: scale(1.01);
+    transition: 0.3s;
+}
+h1,h2,h3{
+    text-transform: uppercase;
+    text-align: center;
+    color: rgb(209, 209, 0);
+}
+p{
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 15px;
+    color: rgb(184, 184, 184);
+}
+img{
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    height: auto;
+}
+@media (max-width: 600px) {
+    .container{
+        padding: 10px;
+    }
+    h1{
+        font-size: 20px;
+    }
+}
+ul,li{
+    color: rgb(209, 209, 0);
+}
